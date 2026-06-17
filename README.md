@@ -10,7 +10,7 @@
 
 <h3>👋 Who am I?</h3>
 <p>
-Hey, I’m <strong>Navinash</strong> — but you can call me <strong>Navi</strong>. Student. Tech nerd. Forever leveling up my dev skills.
+Hey, I’m <strong>Navinash</strong> — but you can call me <strong>Navi</strong>.
 </p>
 
 <h3>🔥 What am I working on right now?</h3>
@@ -23,8 +23,9 @@ Hey, I’m <strong>Navinash</strong> — but you can call me <strong>Navi</stron
 <h3>🛠️ Stack & tools</h3>
 <ul>
   <li><strong>Languages:</strong> Java, JavaScript, Python</li>
-  <li><strong>Web:</strong> HTML, CSS, React (basics)</li>
-  <li><strong>Tools:</strong> Git, GitHub, VS Code, MySQL</li>
+  <li><strong>Web:</strong> HTML, CSS, React, Angular</li><li>
+    <strong>Database:</strong> MySQL, PostgreSQL, MongoDB</li>
+  <li><strong>Tools:</strong> Git, GitHub, VS Code, IntelliJ, Eclipse</li>
 </ul>
 
 <p>slow grind, steady progress</p>
