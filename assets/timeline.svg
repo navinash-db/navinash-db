@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0D1117"/>
+<stop offset="100%" stop-color="#161B22"/>
+</linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#58A6FF" flood-opacity="0.18"/></filter>
+<style>
+.title{font:600 22px monospace;fill:#E6EDF3}
+.year{font:700 17px monospace;fill:#58A6FF}
+.text{font:16px monospace;fill:#C9D1D9}
+.small{font:15px monospace;fill:#8B949E}
+</style>
+</defs>
+<rect x="25" y="25" width="850" height="510" rx="20" fill="url(#bg)" stroke="#30363D" stroke-width="2" filter="url(#shadow)"/>
+<circle cx="60" cy="58" r="7" fill="#FF5F56"/><circle cx="82" cy="58" r="7" fill="#FFBD2E"/><circle cx="104" cy="58" r="7" fill="#27C93F"/>
+<text x="450" y="64" text-anchor="middle" class="title">navi --experience</text>
+<line x1="40" y1="85" x2="860" y2="85" stroke="#30363D"/>
+<line x1="150" y1="120" x2="150" y2="485" stroke="#58A6FF" stroke-width="2"/>
+<circle cx="150" cy="130" r="7" fill="#58A6FF"/><text x="40" y="135" class="year">2022–2026</text><text x="180" y="130" class="text">B.Tech Information Technology</text><text x="180" y="154" class="small">Meenakshi College of Engineering</text><circle cx="150" cy="215" r="7" fill="#58A6FF"/><text x="40" y="220" class="year">Jul 2025</text><text x="180" y="215" class="text">Full Stack Developer Intern</text><text x="180" y="239" class="small">VCodez Technologies</text><circle cx="150" cy="300" r="7" fill="#58A6FF"/><text x="40" y="305" class="year">Oct 2025</text><text x="180" y="300" class="text">Full Stack Developer Intern</text><text x="180" y="324" class="small">NSIC</text><circle cx="150" cy="385" r="7" fill="#58A6FF"/><text x="40" y="390" class="year">2026–Present</text><text x="180" y="385" class="text">SDE Intern</text><text x="180" y="409" class="small">Chitralai</text><circle cx="150" cy="470" r="7" fill="#58A6FF"/><text x="40" y="475" class="year">Present</text><text x="180" y="470" class="text">Building Scalable Java Applications</text><text x="180" y="494" class="small">Learning AWS • System Design</text></svg>
