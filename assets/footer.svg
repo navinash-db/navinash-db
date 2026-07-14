@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0D1117"/>
+<stop offset="100%" stop-color="#161B22"/>
+</linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#58A6FF" flood-opacity="0.18"/></filter>
+<style>
+.title{font:600 22px monospace;fill:#E6EDF3}
+.cmd{font:18px monospace;fill:#58A6FF}
+.txt{font:18px monospace;fill:#C9D1D9}
+.big{font:700 96px monospace;fill:#58A6FF}
+.sui{font:700 54px monospace;fill:#E6EDF3}
+.quote{font:italic 22px monospace;fill:#8B949E}
+</style>
+</defs>
+
+<rect x="25" y="25" width="850" height="570" rx="20" fill="url(#bg)" stroke="#30363D" stroke-width="2" filter="url(#shadow)"/>
+
+<circle cx="60" cy="58" r="7" fill="#FF5F56"/>
+<circle cx="82" cy="58" r="7" fill="#FFBD2E"/>
+<circle cx="104" cy="58" r="7" fill="#27C93F"/>
+
+<text x="450" y="64" text-anchor="middle" class="title">navi --legacy</text>
+<line x1="40" y1="85" x2="860" y2="85" stroke="#30363D"/>
+
+<text x="70" y="140" class="cmd">$ navi --legacy</text>
+
+<text x="450" y="210" text-anchor="middle" class="txt">Building  &gt;  Talking</text>
+<text x="450" y="245" text-anchor="middle" class="txt">Learning  &gt;  Knowing</text>
+
+<text x="450" y="330" text-anchor="middle" class="big">7</text>
+
+<text x="450" y="420" text-anchor="middle" class="sui">Suiii!</text>
+<text x="450" y="460" text-anchor="middle" class="txt">⚡</text>
+
+<line x1="180" y1="500" x2="720" y2="500" stroke="#30363D"/>
+
+<text x="450" y="545" text-anchor="middle" class="quote">Discipline &gt; Motivation</text>
+
+</svg>

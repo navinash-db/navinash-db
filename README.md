@@ -1,82 +1,90 @@
-<div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" /> </div>
+<div align="center">
 
-<br>
+# NAVINASH D.B.
 
-![](https://komarev.com/ghpvc/?username=navinash-db&color=red&style=for-the-badge&label=VIEWS)
+**Full Stack Developer • Java Backend Engineer**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Java+%7C+Spring+Boot+%7C+React;Always+Learning+Something+New" />
+
+![](https://komarev.com/ghpvc/?username=navinash-db&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
-<h2>💫 About Me</h2>
+---
 
-<h3>👋 Who am I?</h3>
-<p>
-Hey, I’m <strong>Navinash</strong> — but you can call me <strong>Navi</strong>.
+## `$ navi --help`
+
+```text
+Available Commands
+
+--info
+--stack
+--projects
+--experience
+--contact
+--legacy
+```
+
+---
+
+## `$ navi --info`
+
+<p align="center">
+<img src="./assets/info.svg" width="100%">
 </p>
 
-<h3>🔥 What am I working on right now?</h3>
-<ul>
-  <li>learning full-stack development</li>
-  <li>actually <strong>shipping</strong> small projects instead of “learn and forget”</li>
-  <li>improving problem-solving and writing cleaner code</li>
-</ul>
+---
 
-<h3>🛠️ Stack & tools</h3>
-<ul>
-  <li><strong>Languages:</strong> Java, JavaScript, Python</li>
-  <li><strong>Web:</strong> HTML, CSS, React, Angular</li><li>
-    <strong>Database:</strong> MySQL, PostgreSQL, MongoDB</li>
-  <li><strong>Tools:</strong> Git, GitHub, VS Code, IntelliJ, Eclipse</li>
-</ul>
+## `$ navi --stack`
 
-<p>slow grind, steady progress</p>
+<p align="center">
+<img src="./assets/stack.svg" width="100%">
+</p>
 
-<h3>📫 Reach me</h3>
-<p>Ping me here on GitHub or wherever you found this.</p>
+---
 
+## `$ navi --projects`
 
-## 🌐 Socials:
+<p align="center">
+<img src="./assets/projects.svg" width="100%">
+</p>
+
 <div align="center">
-  <a href="https://www.linkedin.com/in/navinash-db/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="60" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/xsimplistic/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="37" height="60" alt="instagram logo"  />
-  </a>
-  <a href="mailto:db.navinash@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="37" height="60" alt="gmail logo"  />
-  </a>
+
+| Project                              | Repository |
+| ------------------------------------ | ---------- |
+| Resume Screening & Candidate Ranking | https://github.com/navinash-db/resume-screening-app   |
+| NeuroPrecision AI                    | https://github.com/navinash-db/NeuroPrecision_AI   |
+| Water Quality Monitoring             | https://github.com/navinash-db/water-quality-system   |
+
 </div>
 
-# 💻 Tech Stack:
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/angular/DD0031" height="60" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="60" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="60" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="60" alt="canva logo"  />
-  <img width="12" />
-</div>
-<br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouz/maurodesouz/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouz/maurodesouz/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouz/maurodesouz/output/pacman-contribution-graph.svg">
-</picture>
+---
 
-<div align="center"> <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" /> </div>
+## `$ navi --experience`
+
+<p align="center">
+<img src="./assets/timeline.svg" width="100%">
+</p>
+
+---
+
+## `$ navi --contact`
+
+<div align="center">
+
+🌐 Portfolio: https://navinash.netlify.app/
+
+💼 LinkedIn: https://linkedin.com/in/navinash-db
+
+📧 Email: db.navinash@gmail.com
+
+</div>
+
+---
+
+## `$ navi --legacy`
+
+<p align="center">
+<img src="./assets/footer.svg" width="100%">
+</p>
